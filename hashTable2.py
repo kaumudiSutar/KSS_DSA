@@ -21,6 +21,7 @@ def display():
 # Main program
 insert(10)  # Insert 10
 insert(20)  # Insert 20
+
 insert(15)  # Insert 15
 insert(25)  # Insert 25
 
